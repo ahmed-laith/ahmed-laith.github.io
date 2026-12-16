@@ -213,3 +213,28 @@ html[lang="ar"] .cs-footer { letter-spacing: 0; font-size: 13px; }
   .cs-cover img { max-height: 72vh !important; object-fit: contain !important; }
   .cs-step-media img { max-height: 72vh !important; object-fit: contain !important; }
 }
+
+
+/* Crawlable language link inside .cs-lang matches button styling exactly */
+.cs-nav .cs-lang a.cs-lang-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: var(--muted);
+  font: 700 12px/1 'Thmanyah Sans', Archivo, sans-serif;
+  letter-spacing: .14em;
+  min-width: 44px;
+  min-height: 36px;
+  padding: 0 12px;
+  transition: background .2s ease, color .2s ease;
+}
+.cs-nav .cs-lang a.cs-lang-link[data-lang-btn="ar"] {
+  font-family: 'Tajawal', sans-serif;
+  font-size: 14px;
+  letter-spacing: 0;
+  border-inline-start: 1px solid rgba(247, 247, 245, .28);
+}
+.cs-nav .cs-lang a.cs-lang-link:hover {
+  color: var(--text);
+}
